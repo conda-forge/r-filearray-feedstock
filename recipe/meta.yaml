@@ -3,7 +3,7 @@
 
 package:
   name: r-filearray
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 923956e00283f53100d906ac0cf00f742955cec0c58350440ba5096de932b798
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
